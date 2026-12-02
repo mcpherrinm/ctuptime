@@ -1,27 +1,6 @@
 {
-  "evaluated": "2026-12-01T04:18:00Z",
+  "evaluated": "2026-12-01T23:48:00Z",
   "events": [
-    {
-      "id": "tag:mcpherrinm.github.io,2026-09-02:ctuptime/sectigo.com/1788364680",
-      "operator": "sectigo.com",
-      "published": "2026-09-02T15:58:00Z",
-      "since": "2026-09-01T12:08:00Z",
-      "logs": {
-        "https://elephant2026h2.ct.sectigo.com/": {
-          "add-chain": 8.3333,
-          "add-pre-chain": 16.6667,
-          "get-entries": 52.8571,
-          "get-sth": 78.4173,
-          "get-sth-consistency": 49.6403
-        },
-        "https://tiger2026h2.ct.sectigo.com/": {
-          "add-chain": 63.6364,
-          "add-pre-chain": 41.6667,
-          "get-entries": 75.9124,
-          "get-sth-consistency": 66.6667
-        }
-      }
-    },
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
       "operator": "googleapis.com",
@@ -162,7 +141,6 @@
     "https://elephant2026h2.ct.sectigo.com/ add-chain 1794621480": "2026-11-14T01:58:00Z",
     "https://elephant2026h2.ct.sectigo.com/ add-pre-chain 1793077080": "2026-10-27T04:58:00Z",
     "https://elephant2026h2.ct.sectigo.com/ add-pre-chain 1794597480": "2026-11-13T19:18:00Z",
-    "https://elephant2026h2.ct.sectigo.com/ get-sth 1788328080": "2026-09-02T05:48:00Z",
     "https://elephant2027h1.ct.sectigo.com/ add-chain 1794597480": "2026-11-13T19:18:00Z",
     "https://elephant2027h1.ct.sectigo.com/ add-pre-chain 1794621480": "2026-11-14T01:58:00Z",
     "https://elephant2027h1.ct.sectigo.com/ add-pre-chain 1795463880": "2026-11-23T19:58:00Z",
