@@ -1,6 +1,6 @@
 # HELP ct_uptime_timestamp Unix timestamp of the last CT endpoint uptime data update.
 # TYPE ct_uptime_timestamp gauge
-ct_uptime_timestamp 1796576280
+ct_uptime_timestamp 1796600880
 # HELP ct_uptime CT log endpoint uptime over the past 24 hours.
 # TYPE ct_uptime gauge
 ct_uptime{log="https://coachandhorses2026h2.staging.certificate.transparency.goog/",endpoint="add-chain"} 100.0000
@@ -26,6 +26,7 @@ ct_uptime{log="https://ct-2027h1-sunlight-v2.sheca.com/",endpoint="tile"} 100.00
 ct_uptime{log="https://ct-2027h2-sunlight-v2.sheca.com/",endpoint="add-chain"} 100.0000
 ct_uptime{log="https://ct-2027h2-sunlight-v2.sheca.com/",endpoint="add-pre-chain"} 100.0000
 ct_uptime{log="https://ct-2027h2-sunlight-v2.sheca.com/",endpoint="checkpoint"} 100.0000
+ct_uptime{log="https://ct-2027h2-sunlight-v2.sheca.com/",endpoint="get-roots"} 100.0000
 ct_uptime{log="https://ct-2027h2-sunlight-v2.sheca.com/",endpoint="tile"} 100.0000
 ct_uptime{log="https://ct-2028h1-sunlight-v2.sheca.com/",endpoint="add-chain"} 100.0000
 ct_uptime{log="https://ct-2028h1-sunlight-v2.sheca.com/",endpoint="add-pre-chain"} 100.0000
@@ -71,7 +72,7 @@ ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2026/",endpoint="get-sth"} 1
 ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2026/",endpoint="get-sth-consistency"} 100.0000
 ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2027/",endpoint="add-chain"} 100.0000
 ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2027/",endpoint="add-pre-chain"} 100.0000
-ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2027/",endpoint="get-entries"} 99.3007
+ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2027/",endpoint="get-entries"} 99.2958
 ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2027/",endpoint="get-proof-by-hash"} 100.0000
 ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2027/",endpoint="get-roots"} 100.0000
 ct_uptime{log="https://ct.cloudflare.com/logs/nimbus2027/",endpoint="get-sth"} 100.0000
@@ -117,13 +118,13 @@ ct_uptime{log="https://elephant2026h2.ct.sectigo.com/",endpoint="get-proof-by-ha
 ct_uptime{log="https://elephant2026h2.ct.sectigo.com/",endpoint="get-roots"} 100.0000
 ct_uptime{log="https://elephant2026h2.ct.sectigo.com/",endpoint="get-sth"} 100.0000
 ct_uptime{log="https://elephant2026h2.ct.sectigo.com/",endpoint="get-sth-consistency"} 100.0000
-ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="add-chain"} 83.3333
-ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="add-pre-chain"} 66.6667
-ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="get-entries"} 95.0704
+ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="add-chain"} 75.0000
+ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="add-pre-chain"} 58.3333
+ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="get-entries"} 94.3662
 ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="get-proof-by-hash"} 100.0000
 ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="get-roots"} 100.0000
 ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="get-sth"} 100.0000
-ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="get-sth-consistency"} 94.4056
+ct_uptime{log="https://elephant2027h1.ct.sectigo.com/",endpoint="get-sth-consistency"} 92.2535
 ct_uptime{log="https://elephant2027h2.ct.sectigo.com/",endpoint="add-chain"} 100.0000
 ct_uptime{log="https://elephant2027h2.ct.sectigo.com/",endpoint="add-pre-chain"} 100.0000
 ct_uptime{log="https://elephant2027h2.ct.sectigo.com/",endpoint="get-entries"} 100.0000
@@ -400,7 +401,7 @@ ct_uptime{log="https://rennet2027h1.log.ct.ipng.ch/",endpoint="get-roots"} 100.0
 ct_uptime{log="https://rennet2027h1.log.ct.ipng.ch/",endpoint="tile"} 100.0000
 ct_uptime{log="https://rennet2027h2.log.ct.ipng.ch/",endpoint="add-chain"} 100.0000
 ct_uptime{log="https://rennet2027h2.log.ct.ipng.ch/",endpoint="add-pre-chain"} 100.0000
-ct_uptime{log="https://rennet2027h2.log.ct.ipng.ch/",endpoint="checkpoint"} 100.0000
+ct_uptime{log="https://rennet2027h2.log.ct.ipng.ch/",endpoint="checkpoint"} 99.2958
 ct_uptime{log="https://rennet2027h2.log.ct.ipng.ch/",endpoint="get-roots"} 100.0000
 ct_uptime{log="https://rennet2027h2.log.ct.ipng.ch/",endpoint="tile"} 100.0000
 ct_uptime{log="https://sabre2026h2.ct.sectigo.com/",endpoint="get-entries"} 100.0000
@@ -485,7 +486,7 @@ ct_uptime{log="https://tiger2026h2.ct.sectigo.com/",endpoint="get-entries"} 98.5
 ct_uptime{log="https://tiger2026h2.ct.sectigo.com/",endpoint="get-proof-by-hash"} 100.0000
 ct_uptime{log="https://tiger2026h2.ct.sectigo.com/",endpoint="get-roots"} 100.0000
 ct_uptime{log="https://tiger2026h2.ct.sectigo.com/",endpoint="get-sth"} 100.0000
-ct_uptime{log="https://tiger2026h2.ct.sectigo.com/",endpoint="get-sth-consistency"} 97.9021
+ct_uptime{log="https://tiger2026h2.ct.sectigo.com/",endpoint="get-sth-consistency"} 97.8873
 ct_uptime{log="https://tiger2027h1.ct.sectigo.com/",endpoint="add-chain"} 100.0000
 ct_uptime{log="https://tiger2027h1.ct.sectigo.com/",endpoint="add-pre-chain"} 100.0000
 ct_uptime{log="https://tiger2027h1.ct.sectigo.com/",endpoint="get-entries"} 100.0000
