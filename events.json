@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-07T20:48:00Z",
+  "evaluated": "2026-12-08T05:58:00Z",
   "events": [
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
@@ -138,13 +138,13 @@
       "since": "2026-12-06T07:58:00Z",
       "logs": {
         "https://elephant2026h2.ct.sectigo.com/": {
-          "add-chain": 81.8182
+          "add-chain": 75
         },
         "https://elephant2027h1.ct.sectigo.com/": {
-          "add-chain": 58.3333,
+          "add-chain": 54.5455,
           "add-pre-chain": 58.3333,
-          "get-entries": 83.3333,
-          "get-sth-consistency": 76.087
+          "get-entries": 78.5714,
+          "get-sth-consistency": 69.0648
         }
       }
     }
