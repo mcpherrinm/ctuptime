@@ -10,12 +10,12 @@
   <link href="https://mcpherrinm.github.io/ctuptime/" rel="alternate" type="text/html"></link>
   <entry>
     <id>tag:mcpherrinm.github.io,2026-12-10:ctuptime/trustasia.com/1796894880</id>
-    <title>trustasia.com: 4 logs below 90.00% uptime, lowest 50.35%</title>
+    <title>trustasia.com: 4 logs below 90.00% uptime, lowest 50.00%</title>
     <link href="https://mcpherrinm.github.io/ctuptime/" rel="alternate" type="text/html"></link>
     <published>2026-12-10T09:28:00Z</published>
     <updated>2026-12-10T09:28:00Z</updated>
-    <summary type="text">Since 2026-12-09 05:48 UTC:&#xA;ct2026-a.trustasia.com/log2026a: get-entries 50.35%, add-chain 66.67%, add-pre-chain 66.67%&#xA;ct2026-b.trustasia.com/log2026b: get-entries 56.03%, add-pre-chain 66.67%, add-chain 75.00%&#xA;hetu2027.trustasia.com/hetu2027: get-entries 61.70%, add-chain 66.67%, add-pre-chain 70.00%&#xA;luoshu2027.trustasia.com/luoshu2027: add-chain 58.33%, add-pre-chain 72.73%</summary>
-    <content type="html">&lt;p&gt;Since 2026-12-09 05:48 UTC:&lt;/p&gt;&#xA;&lt;p&gt;ct2026-a.trustasia.com/log2026a: get-entries 50.35%, add-chain 66.67%, add-pre-chain 66.67%&lt;/p&gt;&#xA;&lt;p&gt;ct2026-b.trustasia.com/log2026b: get-entries 56.03%, add-pre-chain 66.67%, add-chain 75.00%&lt;/p&gt;&#xA;&lt;p&gt;hetu2027.trustasia.com/hetu2027: get-entries 61.70%, add-chain 66.67%, add-pre-chain 70.00%&lt;/p&gt;&#xA;&lt;p&gt;luoshu2027.trustasia.com/luoshu2027: add-chain 58.33%, add-pre-chain 72.73%&lt;/p&gt;</content>
+    <summary type="text">Since 2026-12-09 05:48 UTC:&#xA;ct2026-a.trustasia.com/log2026a: get-entries 50.35%, add-chain 63.64%, add-pre-chain 66.67%&#xA;ct2026-b.trustasia.com/log2026b: add-pre-chain 50.00%, get-entries 51.45%, add-chain 63.64%&#xA;hetu2027.trustasia.com/hetu2027: add-pre-chain 50.00%, get-entries 53.62%, add-chain 66.67%&#xA;luoshu2027.trustasia.com/luoshu2027: add-chain 54.55%, add-pre-chain 72.73%</summary>
+    <content type="html">&lt;p&gt;Since 2026-12-09 05:48 UTC:&lt;/p&gt;&#xA;&lt;p&gt;ct2026-a.trustasia.com/log2026a: get-entries 50.35%, add-chain 63.64%, add-pre-chain 66.67%&lt;/p&gt;&#xA;&lt;p&gt;ct2026-b.trustasia.com/log2026b: add-pre-chain 50.00%, get-entries 51.45%, add-chain 63.64%&lt;/p&gt;&#xA;&lt;p&gt;hetu2027.trustasia.com/hetu2027: add-pre-chain 50.00%, get-entries 53.62%, add-chain 66.67%&lt;/p&gt;&#xA;&lt;p&gt;luoshu2027.trustasia.com/luoshu2027: add-chain 54.55%, add-pre-chain 72.73%&lt;/p&gt;</content>
   </entry>
   <entry>
     <id>tag:mcpherrinm.github.io,2026-12-06:ctuptime/sectigo.com/1796543880</id>

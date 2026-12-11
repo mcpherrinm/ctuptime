@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-10T09:28:00Z",
+  "evaluated": "2026-12-11T03:28:00Z",
   "events": [
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
@@ -155,22 +155,22 @@
       "since": "2026-12-09T05:48:00Z",
       "logs": {
         "https://ct2026-a.trustasia.com/log2026a/": {
-          "add-chain": 66.6667,
+          "add-chain": 63.6364,
           "add-pre-chain": 66.6667,
           "get-entries": 50.3546
         },
         "https://ct2026-b.trustasia.com/log2026b/": {
-          "add-chain": 75,
-          "add-pre-chain": 66.6667,
-          "get-entries": 56.0284
+          "add-chain": 63.6364,
+          "add-pre-chain": 50,
+          "get-entries": 51.4493
         },
         "https://hetu2027.trustasia.com/hetu2027/": {
           "add-chain": 66.6667,
-          "add-pre-chain": 70,
-          "get-entries": 61.7021
+          "add-pre-chain": 50,
+          "get-entries": 53.6232
         },
         "https://luoshu2027.trustasia.com/luoshu2027/": {
-          "add-chain": 58.3333,
+          "add-chain": 54.5455,
           "add-pre-chain": 72.7273
         }
       }
