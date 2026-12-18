@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-17T23:48:00Z",
+  "evaluated": "2026-12-18T06:28:00Z",
   "events": [
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
@@ -182,7 +182,7 @@
       "since": "2026-12-14T07:58:00Z",
       "logs": {
         "https://elephant2027h1.ct.sectigo.com/": {
-          "add-chain": 50,
+          "add-chain": 33.3333,
           "get-sth-consistency": 79.7101
         }
       }
