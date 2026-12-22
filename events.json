@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-22T16:18:00Z",
+  "evaluated": "2026-12-22T21:28:00Z",
   "events": [
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
@@ -188,6 +188,21 @@
           "get-sth-consistency": 54.6099
         }
       }
+    },
+    {
+      "id": "tag:mcpherrinm.github.io,2026-12-22:ctuptime/sectigo.com/1797974880",
+      "operator": "sectigo.com",
+      "published": "2026-12-22T21:28:00Z",
+      "since": "2026-12-21T18:28:00Z",
+      "logs": {
+        "https://elephant2027h1.ct.sectigo.com/": {
+          "add-pre-chain": 66.6667
+        },
+        "https://tiger2027h1.ct.sectigo.com/": {
+          "add-chain": 75,
+          "add-pre-chain": 83.3333
+        }
+      }
     }
   ],
   "reported": {
@@ -214,6 +229,7 @@
     "https://elephant2027h1.ct.sectigo.com/ add-pre-chain 1795463880": "2026-11-23T19:58:00Z",
     "https://elephant2027h1.ct.sectigo.com/ add-pre-chain 1796543880": "2026-12-06T07:58:00Z",
     "https://elephant2027h1.ct.sectigo.com/ add-pre-chain 1797524280": "2026-12-17T16:18:00Z",
+    "https://elephant2027h1.ct.sectigo.com/ add-pre-chain 1797877680": "2026-12-21T18:28:00Z",
     "https://elephant2027h1.ct.sectigo.com/ get-entries 1796676480": "2026-12-07T20:48:00Z",
     "https://elephant2027h1.ct.sectigo.com/ get-entries 1797497280": "2026-12-17T08:48:00Z",
     "https://elephant2027h1.ct.sectigo.com/ get-sth-consistency 1796676480": "2026-12-07T20:48:00Z",
@@ -251,6 +267,8 @@
     "https://tiger2026h2.ct.sectigo.com/ add-pre-chain 1794597480": "2026-11-13T19:18:00Z",
     "https://tiger2026h2.ct.sectigo.com/ get-sth-consistency 1792331880": "2026-10-18T13:58:00Z",
     "https://tiger2027h1.ct.sectigo.com/ add-chain 1794621480": "2026-11-14T01:58:00Z",
+    "https://tiger2027h1.ct.sectigo.com/ add-chain 1797929280": "2026-12-22T08:48:00Z",
+    "https://tiger2027h1.ct.sectigo.com/ add-pre-chain 1797974880": "2026-12-22T21:28:00Z",
     "https://tiger2027h2.ct.sectigo.com/ add-chain 1794597480": "2026-11-13T19:18:00Z",
     "https://tiger2027h2.ct.sectigo.com/ add-pre-chain 1794597480": "2026-11-13T19:18:00Z"
   }
