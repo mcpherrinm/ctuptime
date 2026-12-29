@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-29T12:38:00Z",
+  "evaluated": "2026-12-29T20:48:00Z",
   "events": [
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
@@ -199,7 +199,7 @@
           "add-chain": 50,
           "add-pre-chain": 41.6667,
           "get-entries": 73.1884,
-          "get-sth-consistency": 63.7681
+          "get-sth-consistency": 62.1429
         },
         "https://tiger2027h1.ct.sectigo.com/": {
           "add-chain": 75,
