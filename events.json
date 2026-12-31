@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-31T14:48:00Z",
+  "evaluated": "2026-12-31T20:58:00Z",
   "events": [
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
@@ -206,6 +206,22 @@
           "add-pre-chain": 83.3333
         }
       }
+    },
+    {
+      "id": "tag:mcpherrinm.github.io,2026-12-31:ctuptime/trustasia.com/1798750680",
+      "operator": "trustasia.com",
+      "published": "2026-12-31T20:58:00Z",
+      "since": "2026-12-30T17:48:00Z",
+      "logs": {
+        "https://ct2026-a.trustasia.com/log2026a/": {
+          "add-chain": 83.3333,
+          "add-pre-chain": 75,
+          "get-entries": 71.223
+        },
+        "https://ct2026-b.trustasia.com/log2026b/": {
+          "get-entries": 67.6259
+        }
+      }
     }
   ],
   "reported": {
@@ -215,11 +231,15 @@
     "https://ct.googleapis.com/logs/eu1/xenon2027h1/ get-sth 1791238680": "2026-10-05T22:18:00Z",
     "https://ct.googleapis.com/logs/eu1/xenon2027h1/ get-sth-consistency 1791182880": "2026-10-05T06:48:00Z",
     "https://ct2026-a.trustasia.com/log2026a/ add-chain 1796795280": "2026-12-09T05:48:00Z",
+    "https://ct2026-a.trustasia.com/log2026a/ add-chain 1798750680": "2026-12-31T20:58:00Z",
     "https://ct2026-a.trustasia.com/log2026a/ add-pre-chain 1796846280": "2026-12-09T19:58:00Z",
+    "https://ct2026-a.trustasia.com/log2026a/ add-pre-chain 1798750680": "2026-12-31T20:58:00Z",
     "https://ct2026-a.trustasia.com/log2026a/ get-entries 1796795280": "2026-12-09T05:48:00Z",
+    "https://ct2026-a.trustasia.com/log2026a/ get-entries 1798652880": "2026-12-30T17:48:00Z",
     "https://ct2026-b.trustasia.com/log2026b/ add-chain 1796795280": "2026-12-09T05:48:00Z",
     "https://ct2026-b.trustasia.com/log2026b/ add-pre-chain 1796894880": "2026-12-10T09:28:00Z",
     "https://ct2026-b.trustasia.com/log2026b/ get-entries 1796795280": "2026-12-09T05:48:00Z",
+    "https://ct2026-b.trustasia.com/log2026b/ get-entries 1798652880": "2026-12-30T17:48:00Z",
     "https://elephant2026h2.ct.sectigo.com/ add-chain 1794621480": "2026-11-14T01:58:00Z",
     "https://elephant2026h2.ct.sectigo.com/ add-chain 1796676480": "2026-12-07T20:48:00Z",
     "https://elephant2026h2.ct.sectigo.com/ add-pre-chain 1793077080": "2026-10-27T04:58:00Z",
