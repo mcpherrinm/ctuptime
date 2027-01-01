@@ -1,5 +1,5 @@
 {
-  "evaluated": "2026-12-31T20:58:00Z",
+  "evaluated": "2027-01-01T02:48:00Z",
   "events": [
     {
       "id": "tag:mcpherrinm.github.io,2026-10-05:ctuptime/googleapis.com/1791238680",
@@ -214,8 +214,8 @@
       "since": "2026-12-30T17:48:00Z",
       "logs": {
         "https://ct2026-a.trustasia.com/log2026a/": {
-          "add-chain": 83.3333,
-          "add-pre-chain": 75,
+          "add-chain": 58.3333,
+          "add-pre-chain": 50,
           "get-entries": 71.223
         },
         "https://ct2026-b.trustasia.com/log2026b/": {
